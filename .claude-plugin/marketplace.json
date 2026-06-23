@@ -1,0 +1,18 @@
+{
+  "name": "framer-skills",
+  "metadata": {
+    "description": "Claude Code plugins for auditing and maintaining Framer projects."
+  },
+  "owner": {
+    "name": "Sanna Granqvist",
+    "email": "granqvistsanna@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "framer-audit",
+      "source": "./",
+      "description": "Read-only design-QA audit for a live Framer project, plus area-by-area fixes.",
+      "version": "0.1.0"
+    }
+  ]
+}

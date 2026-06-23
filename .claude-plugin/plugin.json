@@ -1,0 +1,13 @@
+{
+  "name": "framer-audit",
+  "version": "0.1.0",
+  "description": "Read-only design-QA audit for a live Framer project, plus area-by-area fixes. Writes a dated report; never touches the canvas until you confirm.",
+  "author": {
+    "name": "Sanna Granqvist",
+    "email": "granqvistsanna@gmail.com"
+  },
+  "homepage": "https://github.com/granqvistsanna-web/framer-audit-plugin",
+  "repository": "https://github.com/granqvistsanna-web/framer-audit-plugin",
+  "license": "MIT",
+  "keywords": ["framer", "audit", "design-qa", "design-system"]
+}
